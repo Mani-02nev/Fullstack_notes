@@ -1,0 +1,67 @@
+## 📅 60-Day Progress Checklist
+
+- [x] **Day 01** – React environment setup, project structure, JSX basics
+- [X] **Day 02** – React components (functional) and props
+- [ ] **Day 03** – State management with useState
+- [ ] **Day 04** – Event handling and conditional rendering
+- [ ] **Day 05** – Lists, keys, and basic component patterns
+- [ ] **Day 06** – useEffect and lifecycle concepts
+- [ ] **Day 07** – Forms handling and controlled components
+- [ ] **Day 08** – React Router and navigation
+- [ ] **Day 09** – API calls using fetch and axios
+- [ ] **Day 10** – Environment variables and config handling
+- [ ] **Day 11** – Error handling and loading states in UI
+- [ ] **Day 12** – UI design patterns for dashboards
+- [ ] **Day 13** – Authentication UI (login/register)
+- [ ] **Day 14** – Frontend project structure and clean code
+- [ ] **Day 15** – Frontend mini-project
+
+- [ ] **Day 16** – Node.js fundamentals
+- [ ] **Day 17** – Express.js and REST API basics
+- [ ] **Day 18** – Middleware and request lifecycle
+- [ ] **Day 19** – RESTful routing and controllers
+- [ ] **Day 20** – Environment variables and backend config
+- [ ] **Day 21** – MongoDB fundamentals and modeling
+- [ ] **Day 22** – Node.js + MongoDB connection
+- [ ] **Day 23** – CRUD operations
+- [ ] **Day 24** – Password hashing and authentication basics
+- [ ] **Day 25** – JWT authentication
+- [ ] **Day 26** – API validation and error handling
+- [ ] **Day 27** – API testing with Postman
+- [ ] **Day 28** – Logging and debugging
+- [ ] **Day 29** – Backend structure best practices
+- [ ] **Day 30** – Backend mini-project
+
+- [ ] **Day 31** – Python basics for AI
+- [ ] **Day 32** – Python environments and packages
+- [ ] **Day 33** – AI, ML, and LLM concepts
+- [ ] **Day 34** – Prompt design basics
+- [ ] **Day 35** – Text processing fundamentals
+- [ ] **Day 36** – AI API integration
+- [ ] **Day 37** – Designing AI services
+- [ ] **Day 38** – AI text summarization
+- [ ] **Day 39** – AI question answering
+- [ ] **Day 40** – AI explanation generation
+- [ ] **Day 41** – AI response formatting
+- [ ] **Day 42** – AI error and latency handling
+- [ ] **Day 43** – Storing AI results in database
+- [ ] **Day 44** – Backend–AI–Frontend flow
+- [ ] **Day 45** – AI features mini-project
+
+- [ ] **Day 46** – Final project planning
+- [ ] **Day 47** – Database schema for project
+- [ ] **Day 48** – Frontend for AI features
+- [ ] **Day 49** – Backend APIs for AI
+- [ ] **Day 50** – AI module integration
+- [ ] **Day 51** – Full authentication flow
+- [ ] **Day 52** – AI history tracking
+- [ ] **Day 53** – Frontend state for AI data
+- [ ] **Day 54** – Full-stack error handling
+- [ ] **Day 55** – Performance optimization
+- [ ] **Day 56** – Security basics
+- [ ] **Day 57** – Deployment preparation
+- [ ] **Day 58** – Frontend deployment
+- [ ] **Day 59** – Backend deployment
+- [ ] **Day 60** – Final testing and documentation
+
+---
