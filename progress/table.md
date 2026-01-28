@@ -2,10 +2,10 @@
 
 - [x] **Day 01** – React environment setup, project structure, JSX basics
 - [X] **Day 02** – React components (functional) and props
-- [ ] **Day 03** – State management with useState
-- [ ] **Day 04** – Event handling and conditional rendering
-- [ ] **Day 05** – Lists, keys, and basic component patterns
-- [ ] **Day 06** – useEffect and lifecycle concepts
+- [X] **Day 03** – State management with useState
+- [X] **Day 04** – Event handling and conditional rendering
+- [X] **Day 05** – Lists, keys, and basic component patterns
+- [X] **Day 06** – useEffect and lifecycle concepts
 - [ ] **Day 07** – Forms handling and controlled components
 - [ ] **Day 08** – React Router and navigation
 - [ ] **Day 09** – API calls using fetch and axios
