@@ -1,25 +1,22 @@
-# 📅 Day 01 – State management with useState
+# Day 01 – React Environment Setup & JSX Basics
 
-##  Time Spent
-1 Hour
+## Topics Covered
+- Node.js & npm installation
+- React project creation (Vite / CRA)
+- Project folder structure
+- JSX syntax and rules
 
-##   Objective
-What I planned to learn today.
+## What I Learned
+- JSX is not HTML, it is JavaScript syntax
+- `{}` is used to embed JS expressions in JSX
+- `src` folder contains application logic
 
----
+## Practice Done
+- Created first React app
+- Modified `App.jsx`
+- Rendered JSX elements
 
-##  Topics Covered
-- Topic 1
-- Topic 2
-- Topic 3
-
----
-
-##  Concept Explanation (Simple Words)
+## Status
+          Completed  
 
 
----
-
-##  Code / Logic Practiced
-```js
-// example
